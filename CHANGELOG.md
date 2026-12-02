@@ -2,6 +2,10 @@
 
 Updates to the [TikTok Ads Library FAST](https://apify.com/data_xplorer/tiktok-ads-library-fast?fpr=6vi1cs) Actor used by this repository. Click **Watch > Custom > Releases** at the top of the page to be notified of new ones.
 
+## Actor v5.4 (2026-12-02)
+
+- Lighter runs: the Actor downloads less data from TikTok for each search. Results are the same.
+
 ## Actor v5.3 (2026-12-02)
 
 - Fixed a problem where some runs returned no ads or fewer than expected.
