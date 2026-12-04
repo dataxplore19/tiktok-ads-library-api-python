@@ -5,6 +5,7 @@ Updates to the [TikTok Ads Library FAST](https://apify.com/data_xplorer/tiktok-a
 ## Actor v5.5 (2026-12-04)
 
 - Fixed a problem where some runs returned no ads.
+- Searches start a few seconds faster.
 
 ## Actor v5.4 (2026-12-02)
 
