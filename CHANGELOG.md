@@ -2,6 +2,26 @@
 
 Updates to the [TikTok Ads Library FAST](https://apify.com/data_xplorer/tiktok-ads-library-fast?fpr=6vi1cs) Actor used by this repository. Click **Watch > Custom > Releases** at the top of the page to be notified of new ones.
 
+## Actor v5.9 (2026-12-17)
+
+- Ad details are complete again on larger runs (since 2026-12-16, some ads came back without their details).
+- Faster runs with ad details.
+
+## Actor v5.8 (2026-12-17)
+
+- Faster start when TikTok shows a verification during the search.
+- Fewer wasted retries when TikTok refuses a page of results.
+- Runs without ad details or media use less memory.
+- A search with no ads now returns one row saying so.
+
+## Actor v5.7 (2026-12-16)
+
+- Usage limits for accounts on the free Apify plan. Paid plans are not affected.
+
+## Actor v5.6 (2026-12-07)
+
+- Clearer log when a run slows down: if no new ad is saved for 30 seconds, the log says what the scraper is waiting for.
+
 ## Actor v5.5 (2026-12-04)
 
 - Fixed a problem where some runs returned no ads.
